@@ -56,7 +56,7 @@ rank_fraction = 0.6
 
 #### 4) Find the element at rank
 
-Then, we look the ordered dataset {15, 20, 35, 40, 50} and find the element for `rank_integer` and `rank_integer + 1`. In our example, rank_integer is 2, therefore, we need to find the second and third elements which are 20 and 35.
+Then, we look at the ordered dataset {15, 20, 35, 40, 50} and find the element corresponding to the  `rank_integer` and `rank_integer + 1`. In our example, rank_integer is 2, therefore, we need to find the second and third elements which are 20 and 35.
 
 ```
 element_value = 20
