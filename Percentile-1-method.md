@@ -6,18 +6,24 @@ The function receives two parameters:
 1. *percentile*: percentile value between 0 and 1 inclusive for which the percentile value will be calculated.
 
 
-For example, this is how we calculate the 40th percentile for the following measurements: 15, 20, 35, 40, 50. Note that we pass the percentile 40 as a decimal value 0.4.
+For example, this is how we calculate the 40th percentile for the following measurements: 35, 20, 50, 40, 15. Note that we pass the percentile 40 as a decimal value 0.4.
 
 ```Swift
-Sigma.percentile1(values: [15, 20, 35, 40, 50], percentile: 0.4)
+Sigma.percentile1(values: [35, 20, 50, 40, 15], percentile: 0.4)
 // Result: 29
 ```
 
 Here is the algorithm used for the calculation:
 
-#### 1) Find the rank
+#### 1) Sort the dataset
 
-First, we find the *rank* of 40th percentile:
+First, we sort the dataset from lowest to highest values:
+
+> sorted_values = [15, 20, 35, 40, 50]
+
+#### 2) Find the rank
+
+Next, we find the *rank* of 40th percentile:
 
 > **Equation 1**
 >
@@ -32,12 +38,12 @@ We substitute the arguments into Equation 1:
 
 > rank = 0.4 * (5 - 1) + 1 = 2.6
 
-#### 2) Get the integer and fractional part of the rank
+#### 3) Get the integer and fractional part of the rank
 
-The integer part of *2.6* is *2*. Note that we are not rounding the value 2.6 but instead taking the whole number. The fractional part of *2.6* is *0.6*.
+The integer part of *2.6* is *2*, this corresponds to the  The fractional part of *2.6* is *0.6*.
 
 > integer = 2
 >
 > fraction = 0.6
 
-
+#### 4) Find
