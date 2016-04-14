@@ -35,26 +35,30 @@ rank = percentile * (N - 1) + 1
 
 Where:
 
-  * *percentile* is the *percentile* argument of the function.
-  * *N* is the size of the dataset which is equal to the size of the array passed as *values* argument.
+  * `percentile` is the *percentile* argument of the function.
+  * `N` is the size of the dataset which is equal to the size of the array passed as *values* argument.
 
 We substitute the arguments into Equation 1:
 
-> rank = 0.4 * (5 - 1) + 1 = 2.6
+```
+rank = 0.4 * (5 - 1) + 1 = 2.6
+```
 
 #### 3) Get the integer and fractional part of the rank
 
 The integer part of *2.6* is *2*, this corresponds to the  The fractional part of *2.6* is *0.6*.
 
-> rank_integer = 2
->
-> rank_fraction = 0.6
+```
+rank_integer = 2
+rank_fraction = 0.6
+``
 
 
 #### 4) Find the element at rank
 
-Now we look the ordered dataset and find the element for *rank_integer* and *rank_integer + 1*. In our example, rank_integer is 2, so we need to find the second and third elements:
+Now we look the ordered dataset and find the element for `rank_integer` and `rank_integer + 1`. In our example, rank_integer is 2, so we need to find the second and third elements:
 
-> element_value =  sorted_values[rank_integer]
->
-> element_plus_one_value =  sorted_values[rank_integer + 1]
+```
+element_value =  sorted_values[rank_integer]
+element_plus_one_value =  sorted_values[rank_integer + 1]
+```
