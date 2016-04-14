@@ -85,6 +85,5 @@ The algorithm described above found the 40th percentile to be 29 for the set of 
 
 ## References
 
-* [Percentiles](http://www.itl.nist.gov/div898/handbook/prc/section2/prc262.htm) from *
-NIST/SEMATECH e-Handbook of Statistical Methods*.
+* [Percentiles](http://www.itl.nist.gov/div898/handbook/prc/section2/prc262.htm) from *NIST/SEMATECH e-Handbook of Statistical Methods*.
 * [Percentile](https://en.wikipedia.org/wiki/Percentile) Wikipedia article.
