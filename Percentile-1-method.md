@@ -19,7 +19,7 @@ Here is the algorithm used for the calculation:
 
 First, we find the *rank* of 40th percentile:
 
-> rank = percentile * (N - 1) + 1   (1)
+> rank = percentile * (N - 1) + 1         (Equation 1)
 
 Where:
 
