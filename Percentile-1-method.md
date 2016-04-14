@@ -15,7 +15,9 @@ Sigma.percentile1(values: [15, 20, 35, 40, 50], percentile: 0.4)
 
 Here is the algorithm used for the calculation:
 
-1) First, we find the *rank* of 40th percentile according to the formula:
+#### 1) Finding the rank
+
+First, we find the *rank* of 40th percentile according to the formula:
 
 > rank = percentile * (N - 1) + 1
 
