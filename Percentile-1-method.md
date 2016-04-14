@@ -23,7 +23,7 @@ First, we sort the dataset from lowest to highest values.
 
 #### 2) Find the rank
 
-Next, we find the *rank* of 40th percentile.
+Next, we find the *rank* of 40th percentile. *Rank* is the position of an element in the dataset. For example, rank 1 is the first element, 2 is the second and N is the last element. This value can be a decimal. For example 3.35 will be used to find the value between the third and fourth elements.
 
 > **Equation 1**
 >
@@ -33,7 +33,6 @@ Where:
 
   * *percentile* is the *percentile* argument of the function.
   * *N* is the size of the dataset which is equal to the size of the array passed as *values* argument.
-  * *rank* is the position of an element in the dataset. For example, rank 1 is the first element, 2 is the second and N is the last element. This value can be a decimal. For example 1.35 will be used to find the value between first and second element.
 
 We substitute the arguments into Equation 1:
 
