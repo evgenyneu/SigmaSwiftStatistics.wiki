@@ -15,7 +15,7 @@ Sigma.percentile1(values: [15, 20, 35, 40, 50], percentile: 0.4)
 
 Here is the algorithm used for the calculation:
 
-#### 1) Finding the rank
+#### 1) Find the rank
 
 First, we find the *rank* of 40th percentile:
 
@@ -31,3 +31,10 @@ Where:
 We substitute the arguments into Equation 1:
 
 > rank = 0.4 * (5 - 1) + 1 = 2.6
+
+#### 2) Get the integer and fractional part of the rank
+
+The integer part of *2.6* is *2*. Note that we are not rounding the value 2.6 but instead taking the whole number. 
+
+The fractional part of *2.6* is *0.6*.
+
