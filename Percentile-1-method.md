@@ -19,15 +19,19 @@ Here is the algorithm used for the calculation:
 
 First, we sort the dataset from lowest to highest values.
 
-> sorted_values = [15, 20, 35, 40, 50]
+```
+sorted_values = [15, 20, 35, 40, 50]
+```
 
 #### 2) Find the rank
 
 Next, we find the *rank* of 40th percentile. *Rank* is the position of an element in the dataset. For example, rank 1 is the first element, 2 is the second and N is the last element. This value can be a decimal. For example 3.35 will be used to find the value between the third and fourth elements.
 
-> **Equation 1**
->
-> rank = percentile * (N - 1) + 1         
+**Equation 1**
+
+```
+rank = percentile * (N - 1) + 1    
+```     
 
 Where:
 
@@ -42,8 +46,15 @@ We substitute the arguments into Equation 1:
 
 The integer part of *2.6* is *2*, this corresponds to the  The fractional part of *2.6* is *0.6*.
 
-> integer = 2
+> rank_integer = 2
 >
-> fraction = 0.6
+> rank_fraction = 0.6
 
-#### 4) Find
+
+#### 4) Find the element at rank
+
+Now we look the ordered dataset and find the element for *rank_integer* and *rank_integer + 1*. In our example, rank_integer is 2, so we need to find the second and third elements:
+
+> element_value =  sorted_values[rank_integer]
+>
+> element_plus_one_value =  sorted_values[rank_integer + 1]
