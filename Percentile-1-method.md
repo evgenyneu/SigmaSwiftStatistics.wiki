@@ -17,13 +17,13 @@ Here is the algorithm used for the calculation:
 
 #### 1) Sort the dataset
 
-First, we sort the dataset from lowest to highest values:
+First, we sort the dataset from lowest to highest values.
 
 > sorted_values = [15, 20, 35, 40, 50]
 
 #### 2) Find the rank
 
-Next, we find the *rank* of 40th percentile:
+Next, we find the *rank* of 40th percentile.
 
 > **Equation 1**
 >
@@ -33,6 +33,7 @@ Where:
 
   * *percentile* is the *percentile* argument of the function.
   * *N* is the size of the dataset which is equal to the size of the array passed as *values* argument.
+  * *rank* position in the dataset. For example, rank 1 corresponds to the first element, 2 - to the second and N, to the last element.
 
 We substitute the arguments into Equation 1:
 
