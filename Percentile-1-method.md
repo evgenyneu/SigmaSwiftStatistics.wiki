@@ -6,7 +6,7 @@ The function receives two parameters:
 * `percentile`: percentile value between 0 and 1 *inclusive*.
 
 
-For example, this is how we calculate the 40th percentile for the following measurements: 35, 20, 50, 40, 15. Note that we pass the percentile 40 as a decimal value 0.4.
+For example, suppose we want to calculate the 40th percentile for the following measurements: 35, 20, 50, 40, 15. We call the `percentile1` and pass the measurements and the percentile as decimal value 0.4.
 
 ```Swift
 Sigma.percentile1(values: [35, 20, 50, 40, 15], percentile: 0.4)
