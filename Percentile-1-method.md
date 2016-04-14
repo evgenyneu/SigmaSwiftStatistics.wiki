@@ -74,7 +74,7 @@ percentile_value = 20 + 0.6 * (35 - 20) = 29
 
 #### Edge cases
 
-The algorithm returns `nil` in the following situations.
+The algorithm is undefined and returns `nil` in the following situations.
 
 1. The supplied `values` array is empty.
 1. The supplied `percentile` value is less than 0 or greater than 1.
