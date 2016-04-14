@@ -41,7 +41,7 @@ Where:
 We substitute the arguments into Equation 1:
 
 ```
-rank = 0.4 * (5 - 1) + 1 = 2.6
+rank = 0.4 * (5 - 1) = 2.6
 ```
 
 #### 3) Get the integer and fractional part of the rank
@@ -56,9 +56,9 @@ rank_fraction = 0.6
 
 #### 4) Find the element at rank
 
-Now we look the ordered dataset and find the element for `rank_integer` and `rank_integer + 1`. In our example, rank_integer is 2, so we need to find the second and third elements:
+Now we look the ordered dataset {15, 20, 35, 40, 50} and find the element for `rank_integer` and `rank_integer + 1`. In our example, rank_integer is 2, therefore, we need to find the second and third elements which are 20 and 35.
 
 ```
-element_value =  sorted_values[rank_integer]
-element_plus_one_value =  sorted_values[rank_integer + 1]
+element_value = 20
+element_plus_one_value = 35
 ```
