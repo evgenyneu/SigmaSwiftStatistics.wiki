@@ -17,11 +17,15 @@ Here is the algorithm used for the calculation:
 
 #### 1) Finding the rank
 
-First, we find the *rank* of 40th percentile according to the formula:
+First, we find the *rank* of 40th percentile:
 
-> rank = percentile * (N - 1) + 1
+> rank = percentile * (N - 1) + 1   (1)
 
 Where:
 
   * *percentile* is the *percentile* argument of the function.
   * *N* is the size of the dataset which is equal to the size of the array passed as *values* argument.
+
+We substitute the arguments into Equation 1:
+
+> rank = 0.4 * (5 - 1) + 1 = 2.6
