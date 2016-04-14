@@ -1,4 +1,4 @@
-This describes the algorithm of `percentile1` method of finding [percentile value](https://en.wikipedia.org/wiki/Percentile) in the dataset. The method is used by PERCENTILE or PERCENTILE.INC functions in Microsoft Excel and PERCENTILE Google Docs Sheets.
+The `percentile1` method is used to find [percentile value](https://en.wikipedia.org/wiki/Percentile) in the dataset. This method is used by PERCENTILE or PERCENTILE.INC functions in Microsoft Excel and PERCENTILE Google Docs Sheets.
 
 The function receives two parameters:
 
