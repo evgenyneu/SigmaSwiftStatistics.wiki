@@ -17,7 +17,7 @@ Here is the algorithm used for the calculation:
 
 #### 1) Sort the dataset
 
-First, we sort the dataset from lowest to highest values.
+Firstly, we sort the dataset from lowest to highest values.
 
 ```
 sorted_values = [15, 20, 35, 40, 50]
@@ -25,7 +25,7 @@ sorted_values = [15, 20, 35, 40, 50]
 
 #### 2) Find the rank
 
-Next, we find the *rank* of 40th percentile. **Rank** is the position of an element in the dataset. For example, rank 1 is the first element, 2 is the second and N is the last element. This value can be a decimal. For example 3.35 will be used to find the value between the third and fourth elements.
+Secondly, we find the *rank* of 40th percentile. **Rank** is the position of an element in the dataset. For example, rank 1 is the first element, 2 is the second and N is the last element. This value can be a decimal. For example 3.35 will be used to find the value between the third and fourth elements.
 
 **Equation 1**
 
@@ -46,7 +46,7 @@ rank = 0.4 * (5 - 1) = 2.6
 
 #### 3) Get the integer and fractional part of the rank
 
-The integer part of *2.6* is *2*, this corresponds to the  The fractional part of *2.6* is *0.6*.
+Next we calculate the integer and fractional parts of the rank. The integer part of *2.6* is *2* and the fractional part of *2.6* is *0.6*.
 
 ```
 rank_integer = 2
@@ -56,9 +56,22 @@ rank_fraction = 0.6
 
 #### 4) Find the element at rank
 
-Now we look the ordered dataset {15, 20, 35, 40, 50} and find the element for `rank_integer` and `rank_integer + 1`. In our example, rank_integer is 2, therefore, we need to find the second and third elements which are 20 and 35.
+Then, we look the ordered dataset {15, 20, 35, 40, 50} and find the element for `rank_integer` and `rank_integer + 1`. In our example, rank_integer is 2, therefore, we need to find the second and third elements which are 20 and 35.
 
 ```
 element_value = 20
 element_plus_one_value = 35
 ```
+
+#### 4) Calculate the percentile value
+
+Finally, we calculate the resulting percentile value. We have found two values by interpolating between `element_value` and `element_plus_one_value` values according to the `rank_fraction`.
+
+```
+percentile_value = element_value + rank_fraction * (element_plus_one_value - element_value)
+percentile_value = 20 + 0.6 * (35 - 20) = 29
+```
+
+### The result
+
+The algorithm described above found the 40th percentile to be 29 for the set of measurements: 35, 20, 50, 40, 15.
