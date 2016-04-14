@@ -3,7 +3,7 @@ The `percentile1` method is used to find a percentile value in the dataset. This
 The function receives two parameters:
 
 * `values`: array of values in the dataset.
-* `percentile`: percentile value between 0 and 1 *inclusive*.
+* `percentile`: percentile between 0 and 1 *inclusive*.
 
 
 For example, suppose we want to calculate the 40th percentile for the following measurements: 35, 20, 50, 40, 15. We call the `percentile1` and pass the measurements and the percentile as decimal value 0.4.
