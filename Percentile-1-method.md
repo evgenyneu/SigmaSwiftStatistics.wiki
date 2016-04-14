@@ -13,7 +13,7 @@ Sigma.percentile1(values: [35, 20, 50, 40, 15], percentile: 0.4)
 // Result: 29
 ```
 
-Here is the algorithm used for the calculation:
+We use the following algorithm to calculate the percentile value:
 
 #### 1) Sort the dataset
 
@@ -82,3 +82,9 @@ The algorithm returns `nil` in the following situations.
 ### The result
 
 The algorithm described above found the 40th percentile to be 29 for the set of measurements: 35, 20, 50, 40, 15.
+
+## References
+
+* [Percentiles](http://www.itl.nist.gov/div898/handbook/prc/section2/prc262.htm) from *
+NIST/SEMATECH e-Handbook of Statistical Methods*.
+* [Percentile](https://en.wikipedia.org/wiki/Percentile) Wikipedia article.
