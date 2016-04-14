@@ -65,7 +65,7 @@ elementPlusOneValue = 35
 
 #### 4) Calculate the percentile value
 
-Finally, we calculate the resulting percentile value. We have found two values by interpolating between `elementValue` and `elementPlusOneValue` values according to the `rankFraction`.
+Finally, we calculate the resulting percentile value by interpolating between `elementValue` and `elementPlusOneValue` values according to the `rankFraction`.
 
 ```
 percentileValue = elementValue + rankFraction * (elementPlusOneValue - elementValue)
