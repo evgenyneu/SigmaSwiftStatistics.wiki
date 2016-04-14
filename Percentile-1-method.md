@@ -6,9 +6,9 @@ The function receives two parameters:
 1. *percentile*: percentile value between 0 and 1 inclusive for which the percentile value will be calculated.
 
 
-Example:
+For example, we want to calculate the 40th percentile for the following measurements: 15, 20, 35, 40, 50:
 
 ```Swift
-Sigma.percentile1(values: [15,20,35,40,50], percentile: 0.4)
+Sigma.percentile1(values: [15, 20, 35, 40, 50], percentile: 0.4)
 // Result: 29
 ```
