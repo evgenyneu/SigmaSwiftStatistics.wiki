@@ -37,6 +37,7 @@ We substitute the arguments into Equation 1:
 The integer part of *2.6* is *2*. Note that we are not rounding the value 2.6 but instead taking the whole number. The fractional part of *2.6* is *0.6*.
 
 > integer = 2
+>
 > fraction = 0.6
 
 
