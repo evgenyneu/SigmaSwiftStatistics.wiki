@@ -20,7 +20,7 @@ We use the following algorithm to calculate the percentile value:
 Firstly, we sort the dataset from lowest to highest values.
 
 ```
-sorted_values = [15, 20, 35, 40, 50]
+sortedValues = [15, 20, 35, 40, 50]
 ```
 
 #### 2) Find the rank
@@ -49,27 +49,27 @@ rank = 0.4 * (5 - 1) = 2.6
 Next we calculate the integer and fractional parts of the rank. The integer part of *2.6* is *2* and the fractional part of *2.6* is *0.6*.
 
 ```
-rank_integer = 2
-rank_fraction = 0.6
+rankInteger = 2
+rankFraction = 0.6
 ```
 
 
 #### 4) Find the element at rank
 
-Then, we look at the ordered dataset {15, 20, 35, 40, 50} and find the element corresponding to the  `rank_integer` and `rank_integer + 1`. In our example, rank_integer is 2, therefore, we need to find the second and third elements which are 20 and 35.
+Then, we look at the ordered dataset {15, 20, 35, 40, 50} and find the element corresponding to the  `rankInteger` and `rankInteger + 1`. In our example, rankInteger is 2, therefore, we need to find the second and third elements which are 20 and 35.
 
 ```
-element_value = 20
-element_plus_one_value = 35
+elementValue = 20
+elementPlusOneValue = 35
 ```
 
 #### 4) Calculate the percentile value
 
-Finally, we calculate the resulting percentile value. We have found two values by interpolating between `element_value` and `element_plus_one_value` values according to the `rank_fraction`.
+Finally, we calculate the resulting percentile value. We have found two values by interpolating between `elementValue` and `elementPlusOneValue` values according to the `rankFraction`.
 
 ```
-percentile_value = element_value + rank_fraction * (element_plus_one_value - element_value)
-percentile_value = 20 + 0.6 * (35 - 20) = 29
+percentileValue = elementValue + rankFraction * (elementPlusOneValue - elementValue)
+percentileValue = 20 + 0.6 * (35 - 20) = 29
 ```
 
 #### Edge cases
