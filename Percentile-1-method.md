@@ -3,7 +3,7 @@ This describes the algorithm of `percentile1` method of finding [percentile valu
 The function receives two parameters:
 
 1. *values*: array of values in the dataset.
-1. *percentile*: percentile value between 0 and 1 inclusive for which the percentile value will be calculated.
+1. *percentile*: percentile value between 0 and 1 *inclusive*.
 
 
 For example, this is how we calculate the 40th percentile for the following measurements: 35, 20, 50, 40, 15. Note that we pass the percentile 40 as a decimal value 0.4.
@@ -71,6 +71,13 @@ Finally, we calculate the resulting percentile value. We have found two values b
 percentile_value = element_value + rank_fraction * (element_plus_one_value - element_value)
 percentile_value = 20 + 0.6 * (35 - 20) = 29
 ```
+
+#### Edge cases
+
+The algorithm returns `nil` in the following situations.
+
+1. The supplied `values` array is empty.
+1. The supplied `percentile` value is less than 0 or greater than 1.
 
 ### The result
 
