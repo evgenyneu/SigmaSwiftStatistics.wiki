@@ -79,6 +79,12 @@ The algorithm is undefined and returns `nil` in the following situations.
 1. The supplied `values` array is empty.
 1. The supplied `percentile` value is less than 0 or greater than 1.
 
+#### 0th, 50th and 100th percentiles
+
+* The `percentile` argument of 0 will return the minimum value in the dataset.
+* The `percentile` argument of 0.5 returns the median value.
+* The `percentile` argument of 1 returns the maximum value from the dataset.
+
 ### The result
 
 The algorithm described above found the 40th percentile to be 29 for the set of measurements: 35, 20, 50, 40, 15.
