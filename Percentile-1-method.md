@@ -51,7 +51,7 @@ The integer part of *2.6* is *2*, this corresponds to the  The fractional part o
 ```
 rank_integer = 2
 rank_fraction = 0.6
-``
+```
 
 
 #### 4) Find the element at rank
