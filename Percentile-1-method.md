@@ -30,13 +30,13 @@ Secondly, we find the *rank* of 40th percentile. **Rank** is the position of an 
 **Equation 1**
 
 ```
-rank = percentile * (N - 1) + 1    
+rank = percentile * (count - 1) + 1    
 ```     
 
 Where:
 
   * `percentile` is the *percentile* argument of the function.
-  * `N` is the size of the dataset which is equal to the size of the array passed as *values* argument.
+  * `count` is the size of the dataset which is equal to the size of the array passed as *values* argument.
 
 We substitute the arguments into Equation 1:
 
