@@ -2,7 +2,7 @@ Use the following setup instructions of the previous versions of the library if 
 
 ## Swift 2.2
 
-**Library version / git tag:** 1.1.8
+*Library version / git tag:* 1.1.8
 
 #### Add source (iOS 7+)
 
