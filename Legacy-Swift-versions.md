@@ -4,7 +4,7 @@ Use the following setup instructions of the previous versions of the library if 
 
 **Library version / git tag:** 1.1.8
 
-**Add source (iOS 7+)**
+#### Add source (iOS 7+)
 
 Simply add [Sigma.swift](https://github.com/evgenyneu/SigmaSwiftStatistics/blob/1.1.8/SigmaSwiftStatistics/Sigma.swift) file to your project.
 
