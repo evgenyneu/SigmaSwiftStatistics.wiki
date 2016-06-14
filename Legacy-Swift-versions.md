@@ -1,4 +1,4 @@
-Use the following setup instructions of the previous versions of the library if you use an older version of Swift.
+Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
 ## Swift 2.2
 
