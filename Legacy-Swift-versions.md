@@ -1,5 +1,13 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
+## Swift 3.0 
+
+*Library version / git tag:* 5.0.1
+
+* *File*: [Sigma.swift](https://github.com/evgenyneu/SigmaSwiftStatistics/blob/5.0.1/SigmaSwiftStatistics/Sigma.swift)
+* *Carthage*: `github "evgenyneu/SigmaSwiftStatistics" ~> 5.0`
+* *CocoaPods*: `pod 'SigmaSwiftStatistics', '~> 5.0'`
+
 
 ## Swift 3.0 Xcode 8 beta
 
