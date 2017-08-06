@@ -41,7 +41,7 @@ Where:
 We substitute the arguments into Equation 1:
 
 ```
-rank = 0.4 * (5 - 1) = 2.6
+rank = 0.4 * (5 - 1) + 1 = 2.6
 ```
 
 #### 3) Get the integer and fractional part of the rank
