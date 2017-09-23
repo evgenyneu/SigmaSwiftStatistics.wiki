@@ -7,6 +7,7 @@ Use the following setup instructions for the previous versions of the library if
 * *File*: [Sigma.swift](https://github.com/evgenyneu/SigmaSwiftStatistics/blob/6.0.0/SigmaSwiftStatistics/Sigma.swift)
 * *Carthage*: `github "evgenyneu/SigmaSwiftStatistics" ~> 6.0`
 * *CocoaPods*: `pod 'SigmaSwiftStatistics', '~> 6.0'`
+* *Swift Package Manager*: version between `6.0.0` and `7.0.0`
 
 ## Swift 3.0 
 
