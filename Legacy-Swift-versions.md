@@ -1,5 +1,17 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
+
+## Swift 4 Xcode 9
+
+*Library version / git tag:* 7.0.2
+
+* *File*: [Sigma.swift](https://github.com/evgenyneu/SigmaSwiftStatistics/blob/7.0.2/SigmaSwiftStatistics/Sigma.swift)
+* *Carthage*: `github "evgenyneu/SigmaSwiftStatistics" ~> 7.0`
+* *CocoaPods*: `pod 'SigmaSwiftStatistics', '~> 7.0'`
+* *Swift Package Manager*: version `7.0.0`
+
+
+
 ## Swift 3.1 Xcode 8.3
 
 *Library version / git tag:* 6.0.0
